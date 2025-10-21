@@ -1,8 +1,3 @@
-Perfect 👌 Here’s a **clean, professional README section** you can copy directly into your GitHub repo (`README.md`).
-It covers everything — setup, dependencies, local testing, and Railway deployment using the **Procfile** method.
-
----
-
 ## 🧙‍♂️ Backend Wizards — Stage 1: String Analyzer Service
 
 This project implements a **RESTful API** that analyzes strings and computes various properties such as length, palindrome check, and SHA-256 hash.
